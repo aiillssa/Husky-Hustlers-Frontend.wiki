@@ -1,4 +1,9 @@
-Welcome to the Husky-Hustlers-Frontend wiki!
+# Welcome to the Husky-Hustlers-Frontend wiki!
+
+(If you want visuals we currently have [2] pages:)
+* [Developer Documentation:](https://github.com/aiillssa/Husky-Hustlers-Frontend/blob/main/Developer%20Documentation.pdf) If you are interested in contributing to our code base
+* [User Manual](https://github.com/aiillssa/Husky-Hustlers-Frontend/blob/main/User%20Documentation.pdf) If you are interested in using the actual web application
+
 
 # Developer Documentation
 ## For Frontend contributions:
