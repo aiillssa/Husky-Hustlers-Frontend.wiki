@@ -1,5 +1,7 @@
 # Welcome to the Husky-Hustlers-Frontend wiki!
 
+* [User Manual](https://github.com/aiillssa/Husky-Hustlers-Frontend/wiki#user-documentation)
+
 # Developer Documentation
 ## For Frontend contributions:
 ### How to obtain source code: 
