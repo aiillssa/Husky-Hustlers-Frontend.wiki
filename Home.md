@@ -136,14 +136,12 @@ To switch versions, type the following command in the terminal: nvm install --<t
 
 Once installed, first clone the [frontend repository](https://github.com/KatharineZhang/Husky-Hustlers-Frontend) and open up the terminal. Type npm install to download the necessary dependencies and follow through the README file.
 
-In addition, please clone this repository to download the server side code: [aiillssa/Husky-Hustler-Backend: Backend for husky hustler](https://github.com/aiillssa/Husky-Hustler-Backend)
-
-For the server: <IDK HOW TO ASK THEM TO SUBMIT THEIR IP??>
+In addition, please clone this repository to download the server-side code: [aiillssa/Husky-Hustler-Backend: Backend for husky hustler](https://github.com/aiillssa/Husky-Hustler-Backend)
 
 ## Running the application:
-To run the frontend of the app, use: npm run start. Navigate to http://localhost:3000/
+To run the frontend of the app, use: `npm run start`. Navigate to http://localhost:3000/
 
-For the server side,type npm install to install the necessary dependencies, then type npm run dev in the terminal and execute.
+For the server side, type `npm install` to install the necessary dependencies, then type `npm run dev` in the terminal and execute. Make sure the server is running in addition to frontend!
 
 ## How to use the software:
 1. First, navigate to the page and press the login button.
@@ -159,7 +157,7 @@ For the server side,type npm install to install the necessary dependencies, then
 ## How to report a bug:
 To report a bug, please submit a new github issue with the “bugs” label. Include a detailed description of input, unexpected/buggy behavior, and expected output associated with the bug.
 
-## Known bugs MIGHT WANT TO MAKE ISSUES FOR EACH OF THESE:
+## Known bugs:
 
 Not able to connect to database:
 Ensure the ENV tokens are correct in .ENV and correctly named according to template.ENV.
