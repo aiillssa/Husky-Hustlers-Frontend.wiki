@@ -89,11 +89,11 @@ This application runs on Node 20.18x. To install node, visit this link: [Node.js
 If you already have node installed, and it is a different version, download Node Version Manager to switch to version 20.18x.
 Here is the guide: [Node Version Manager – NVM Install Guide](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
 Here is a link to the repository: [nvm-sh/nvm: Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions](https://github.com/nvm-sh/nvm)
-To switch versions, type the following command in the terminal: nvm install --<the node version>
+To switch versions, type the following command in the terminal: `nvm install --<the node version>`
 
 Once installed, first clone the [frontend repository](https://github.com/KatharineZhang/Husky-Hustlers-Frontend) and open up the terminal. Type npm install to download the necessary dependencies and follow through the README file.
 
-In addition, please clone this repository to download the server-side code: [aiillssa/Husky-Hustler-Backend: Backend for husky hustler](https://github.com/aiillssa/Husky-Hustler-Backend)
+In addition, please clone this repository to download the server-side code: [aiillssa/Husky-Hustler-Backend: Backend for husky hustler](https://github.com/aiillssa/Husky-Hustler-Backend), then refer to the "Running the application" section below.
 
 ## Running the application:
 To run the frontend of the app, use: `npm run start`. Navigate to http://localhost:3000/
