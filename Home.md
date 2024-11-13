@@ -15,7 +15,7 @@ The code to run the client code is found in the /frontend directory. Within this
 
 * This directory contains all of our components including: /addBusinessPageC, /HomePageC, /LoginPageC, and Navbar.
 
-As the names suggests, 
+* As the names suggests, 
 /addBusinessPage
 [User Documentation.pdf](https://github.com/user-attachments/files/17689820/User.Documentation.pdf)
 C: contains all the components for our “Add Business” Page. This includes custom button components, input fields, and text links
