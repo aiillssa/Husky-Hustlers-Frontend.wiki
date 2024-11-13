@@ -49,8 +49,8 @@ This file is the root display page that will use App.tsx to render the display.
 ### How to Build the Software:
 Make sure you have cloned the repository and downloaded all the dependencies listed within the README file. Then run:
 
-`npm run build`
-`npm start`
+`npm run build` to build the application, and/or 
+`npm start` to run the application
 
 ### How to test Software:
 Run `npm run test`.
