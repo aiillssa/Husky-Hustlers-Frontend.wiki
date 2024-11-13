@@ -13,7 +13,7 @@ The code to run the client code is found in the /frontend directory. Within this
 
 **/components:**
 
-This directory contains all of our components including: /addBusinessPageC, /HomePageC, /LoginPageC, and Navbar.
+*This directory contains all of our components including: /addBusinessPageC, /HomePageC, /LoginPageC, and Navbar.
 
 As the names suggests, 
 /addBusinessPage
