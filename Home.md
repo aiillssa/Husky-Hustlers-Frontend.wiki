@@ -20,7 +20,7 @@ The code to run the client code is found in the /frontend directory. Within this
 [User Documentation.pdf](https://github.com/user-attachments/files/17689820/User.Documentation.pdf)
 C: contains all the components for our “Add Business” Page. 
 * This includes custom button components, input fields, and text links
-* /HomePageC: contains all the components for our “Homepage”. This includes our custom components for our menu, business display rectangles within * /Rectangle1Default, search bar component in /searchBar, search icon in /search, and our settings icon in /settings
+* /HomePageC: contains all the components for our “Homepage”. This includes our custom components for our menu, business display rectangles within /Rectangle1Default, search bar component in /searchBar, search icon in /search, and our settings icon in /settings
 * /LoginPageC: contains all the components for our login page. This includes custom button components in /Button, sign in input within /InputField, design stuff in /Star_Size16 and /X_Size16, and custom link components in /TextLink.
 * Navbar.tsx & Navbar.css: Navbar.tsx contains the components of our navigation bar and Navbar.css contains the styling linked to it.
 
