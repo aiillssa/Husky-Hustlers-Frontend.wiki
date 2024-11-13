@@ -11,7 +11,7 @@ Navigate to the [Husky Hustlers Frontend Repository](https://github.com/aiillssa
 ### Directory layout:
 The code to run the client code is found in the /frontend directory. Within this directory is the src directory, which contains all of our code. Within /src, we have multiple files and directories.
 
-**/components:**
+**Components:**
 
 This directory contains all of our components including: /addBusinessPageC, /HomePageC, /LoginPageC, and Navbar.
 
@@ -23,7 +23,7 @@ C: contains all the components for our “Add Business” Page. This includes cu
 /LoginPageC: contains all the components for our login page. This includes custom button components in /Button, sign in input within /InputField, design stuff in /Star_Size16 and /X_Size16, and custom link components in /TextLink.
 Navbar.tsx & Navbar.css: Navbar.tsx contains the components of our navigation bar and Navbar.css contains the styling linked to it.
 
-**/pages:**
+**Pages:**
 
 
 This directory includes all our pages for our web app:
