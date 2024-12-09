@@ -7,16 +7,26 @@ The code to run the client code is found in the /frontend directory. Within this
 
 **/components:**
 
-* This directory contains all of our components including: /addBusinessPageC, /HomePageC, /LoginPageC, and Navbar.
+* This directory contains all of our components.
 
-* As the names suggests, 
-/addBusinessPage
-[User Documentation.pdf](https://github.com/user-attachments/files/17689820/User.Documentation.pdf)
-C: contains all the components for our “Add Business” Page. 
-* This includes custom button components, input fields, and text links
-* /HomePageC: contains all the components for our “Homepage”. This includes our custom components for our menu, business display rectangles within /Rectangle1Default, search bar component in /searchBar, search icon in /search, and our settings icon in /settings
-* /LoginPageC: contains all the components for our login page. This includes custom button components in /Button, sign in input within /InputField, design stuff in /Star_Size16 and /X_Size16, and custom link components in /TextLink.
+* /addBusinessPageC: contains all the components for our “Add Business” Page. This includes custom button components, input fields.
+
+* /BusinessPageC: contains all the components for our “My Business” Page. This includes an editing button and a delete store button.
+
+* /HomePageC: contains all the components for our “Homepage”. This includes our custom components for display of category buttons and search bar.
+
 * Navbar.tsx & Navbar.css: Navbar.tsx contains the components of our navigation bar and Navbar.css contains the styling linked to it.
+
+* /UploadC contains the components of our image uploading. This includes the users store banner image, the users store icon image, and the users product photos in their store.
+
+* /UploadBannerFormC contains the component & styling to upload banner image
+
+* /UploadeHomepageIconC contains the component & styling to upload homepage store icon image
+
+* /UploadProductImagesC contains the component & styling to upload all the seller’s product images along with captions and prices
+
+* /ProductsGridC contains the component & styling to display all the seller’s product images, captions, and prices
+
 
 **/pages:**
 
