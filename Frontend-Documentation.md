@@ -1,4 +1,3 @@
-# Developer Documentation
 ## For Frontend contributions:
 ### How to obtain source code: 
 Navigate to the [Husky Hustlers Frontend Repository](https://github.com/aiillssa/Husky-Hustlers-Frontend) and clone it. Then, open the README.txt file. From there, open the terminal and navigate to the project’s directory (you should be in ../Husky-Hustlers-Frontend/frontend/ ) and run all the download commands listed in the README file.
