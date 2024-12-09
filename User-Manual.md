@@ -1,4 +1,3 @@
-# User Documentation
 To get further information and view visuals of how to use this, navigate to the /Husky-Hustlers directory and click on the file /User-Documentation
 ## Description: 
 Husky Hustlers is a web platform that allows University of Washington students to promote, discover, and share their businesses or side hustles locally within the student population. Users can create their own storefronts to display to other users with descriptions, categories, and price information (supporting pictures is a work in progress)
