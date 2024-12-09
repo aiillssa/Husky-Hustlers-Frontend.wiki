@@ -38,6 +38,7 @@ To report a bug, please submit a new github issue with the “bugs” label. Inc
 Not able to connect to database:
 Ensure the ENV tokens are correct in .ENV and correctly named according to template.ENV.
 Make sure you are on UW Wifi (or have your IP address in the firewall)
+
 Continuous integration not working:
 Make sure any secrets are updated in the repository under repository secrets
 Tests are passing when we try to push incorrectly formatted data
@@ -46,6 +47,8 @@ Make sure to call the middleware in your test, and pass in the controller method
 Relations in the schema are wrong (one-sided, not updating in the foreign key table, etc,.)
 Make sure to correctly define the schema relationships, certain relations need to be on both classes, others can be one sided.
 Check that we included JoinColumn() when necessary, and did not put it twice in both entities.
+
+
 Certain SQL queries are not allowed in mssql: CONSTRAINT error
 Make sure to turn synchronize to false for a temporary fix
 Otherwise, make sure our schema dependencies and constraints are correctly defined (mssql does not support certain operations)
